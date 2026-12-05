@@ -2,6 +2,14 @@
 
 基于 50 万条电商客户快照，查看用户与渠道分布，比较四种购买状态分类模型，并演示单条、批量预测及 SHAP 解释。
 
+## 仓库内容
+
+- `app.py` 和 `pages/` 提供七个 Streamlit 页面，覆盖数据质量、行为洞察、特征实验、模型评测、原生 SHAP 解释和购买预测。
+- `notebook/` 包含清洗、训练、评估和图表逻辑，以及清除了运行输出的 Notebook。
+- `tests/test_portfolio.py` 是回归测试源码，用于验证页面加载、筛选、单条与批量预测一致性和 SHAP。测试运行所需的数据与模型通过下方步骤在本地准备。
+
+仓库提供代码和复现步骤。原始客户记录、训练产物、实验数据库、运行日志及本地环境均保存在本地。
+
 ## 准备数据
 
 1. 从 [Kaggle 数据集页面](https://www.kaggle.com/datasets/gauthamvijayaraj/customer-purchase-behavior-dataset-e-commerce/data) 获取数据，并遵循数据来源页的许可条款。
