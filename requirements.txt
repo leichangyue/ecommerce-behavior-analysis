@@ -1,0 +1,15 @@
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.6.0
+xgboost==3.1.2
+optuna==4.6.0
+mlflow==3.6.0
+SQLAlchemy==2.0.44
+shap==0.50.0
+pyecharts==2.0.9
+streamlit==1.52.2
+matplotlib==3.10.8
+openpyxl==3.1.5
+ipykernel==6.30.1
